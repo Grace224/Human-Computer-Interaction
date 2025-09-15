@@ -1,15 +1,15 @@
-/* font + reset */
-* { box-sizing: border-box; }
 html, body {
   margin: 0;
   font-family: Roboto, -apple-system, BlinkMacSystemFont, "San Francisco",
                "Segoe UI", "Helvetica Neue", sans-serif,
                "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
+/* directly copied font import style from Path@Penn */
 
 body { 
   background: #fff; 
-  color: black }
+  color: black 
+}
 
 .penn-bar{
   display:flex; 
